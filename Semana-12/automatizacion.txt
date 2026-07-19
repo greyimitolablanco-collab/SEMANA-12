@@ -1,0 +1,4 @@
+Evento de activación: Se registra un nuevo voto en la entidad Apoyo.
+Mensaje enviado:
+ ¡Nuevo apoyo! La causa "Recuperación del parque" recibió un respaldo.
+Información omitida por seguridad: Nombres, correos, identificaciones (cédulas), direcciones IP o datos personales de quien apoya.

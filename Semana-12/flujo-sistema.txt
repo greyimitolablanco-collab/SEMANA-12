@@ -1,0 +1,5 @@
+Creación: Un ciudadano ingresa el título, la descripción y la fecha para publicar una nueva causa comunitaria.
+Registro: El sistema almacena de forma segura la causa en la base de datos para que quede disponible públicamente.
+Difusión: Otros ciudadanos revisan la lista de causas disponibles y leen los detalles de la propuesta de manera anónima.
+Votación: Los usuarios interesados presionan el botón de apoyo, lo que actualiza el contador de la causa en tiempo real.
+Generación: Al finalizar el plazo, el sistema recopila los datos y genera automáticamente un documento PDF formal con la petición y el total de apoyos recibidos.

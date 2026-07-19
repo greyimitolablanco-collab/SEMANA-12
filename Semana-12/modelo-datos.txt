@@ -1,0 +1,13 @@
+Entidad: Causa
+Sirve para almacenar la información de la iniciativa comunitaria que los ciudadanos van a leer.
+id: Identificador único de la causa.
+titulo: Nombre de la propuesta.
+descripcion: Detalle de la iniciativa.
+fecha: Límite para recibir respaldos.
+
+Entidad: Apoyo
+Sirve para registrar cada voto digital y alimentar el contador de respaldos de una propuesta.
+id: Identificador único del apoyo.
+causa_id: Enlace directo al id de la Causa apoyada.
+nombre: Firma o validación de quien apoya.
+fecha: Momento exacto del registro.
